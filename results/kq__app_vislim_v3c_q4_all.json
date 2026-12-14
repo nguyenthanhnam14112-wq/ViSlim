@@ -1,0 +1,18 @@
+{
+ "model": "vislim_v3c_q4",
+ "so_cau": 1900,
+ "gio_audio": 10.26,
+ "WER": 10.96,
+ "CI95": "10.57–11.36",
+ "WER_Bắc": 8.95,
+ "WER_Trung": 13.34,
+ "WER_Nam": 11.17,
+ "TER": 0.46,
+ "BER": 10.51,
+ "gap": 4.39,
+ "gap_CI95": "3.48–5.36",
+ "RTF_cpu": 0.2372,
+ "luong_cpu": 8,
+ "may": "Apple M1 Pro (CPU, onnxruntime, 8 luồng)",
+ "MB_file": 137.6
+}

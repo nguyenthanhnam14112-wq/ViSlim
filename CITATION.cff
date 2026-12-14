@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use ViSlim in your research or software, please cite it as below."
+title: "ViSlim: Sensitivity-Guided Pruning and 4-Bit Quantization for Offline Vietnamese Multi-Dialect Speech Recognition"
+type: software
+authors:
+  - family-names: "Nguyen"
+    given-names: "Thanh Nam"
+    alias: "nguyenthanhnam14112-wq"
+license: MIT
+year: 2026
+keywords:
+  - vietnamese-asr
+  - speech-recognition
+  - model-compression
+  - structured-pruning
+  - quantization-aware-training
+  - onnx
+  - edge-ai
+  - flutter

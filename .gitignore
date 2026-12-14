@@ -1,0 +1,51 @@
+# Python / Virtual Environments
+.venv/
+.venv_app/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model Weights, Checkpoints & Datasets (ViMD is CC-BY-NC-ND — do NOT redistribute)
+checkpoints/
+checkpoints_*/
+**/data/
+hf_cache/
+*.onnx
+*.onnx.data
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.pcm
+*.wav
+*.mp3
+*.flac
+
+# Flutter / Android / iOS / macOS Build Artifacts
+vislim_app/build/
+vislim_app/.dart_tool/
+vislim_app/ios/Pods/
+vislim_app/macos/Pods/
+vislim_app/ios/.symlinks/
+vislim_app/macos/Flutter/ephemeral/
+vislim_app/ios/Flutter/ephemeral/
+vislim_app/android/.gradle/
+vislim_app/android/local.properties
+vislim_app/.flutter-plugins*
+**/xcuserdata/
+**/DerivedData/
+*.apk
+*.aab
+*.ipa
+
+# Logs, OS & Temporary Files
+logs/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+~$*

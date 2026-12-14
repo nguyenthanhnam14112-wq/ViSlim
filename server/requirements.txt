@@ -1,0 +1,18 @@
+# Cài torch RIÊNG trước — cần >= 2.6 (transformers không nạp checkpoint .bin với torch cũ hơn):
+#   pip install "torch==2.6.0" --index-url https://download.pytorch.org/whl/cu124
+transformers>=4.45
+peft>=0.12
+accelerate
+librosa
+soundfile
+jiwer
+pandas
+numpy
+matplotlib
+tqdm
+pyarrow
+huggingface_hub
+gdown
+# tuỳ chọn — xuất định dạng chạy trên thiết bị / lượng tử GPU
+# ctranslate2
+# bitsandbytes

@@ -1,0 +1,5 @@
+cong_trinh,nam,mo_hinh_ngon_ngu,phan_tram_tham_so_cat,dWER_diem,ghi_chu
+BaldWhisper,2025,Whisper-base / Bambara,48,3.38,"WER 33,11 -> 36,49; giữ >90 %; nhanh 2,15×; gộp tầng tốt hơn xoá"
+Structured Sparsity,2025,Whisper-small / Hindi,35.4,0.0,"tuyên bố không suy giảm; bộ nhớ −14 %; FLOPs −18,5 %"
+Distil-Whisper,2023,large-v3 / tiếng Anh,51,1.0,"decoder 32 -> 2 tầng; trong vòng 1 % WER; cần 21.000 giờ dữ liệu"
+Pruning as Regularization,2025,Whisper / tiếng Anh,,-2.38,"tỉa 50 % decoder attention làm WER tốt lên 2,38 điểm (test-other)"

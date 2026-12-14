@@ -1,0 +1,19 @@
+{
+ "model": "vislim_v3c_q4",
+ "tap": "test",
+ "so_cau": 2026,
+ "gio_audio": 10.87,
+ "WER": 9.89,
+ "CI95": "9.5–10.32",
+ "WER_Bắc": 8.22,
+ "WER_Trung": 12.58,
+ "WER_Nam": 9.4,
+ "TER": 0.42,
+ "BER": 9.48,
+ "gap": 4.35,
+ "gap_CI95": "3.41–5.29",
+ "RTF_cpu": 0.4697,
+ "luong_cpu": 10,
+ "may": "Neptune Xeon E5-2680v4 (CPU, 10 luồng)",
+ "MB_file": 137.6
+}
