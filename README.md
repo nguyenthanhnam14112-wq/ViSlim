@@ -26,7 +26,8 @@ Evaluated on the **ViMD** (Vietnamese Multi-Dialect) benchmark:
 | **CPU Inference Speed** | — | — | **RTF 0.24** *(4.2× real-time on Apple M1 Pro CPU, 8 threads, offline)* |
 
 - **Diagnostic / Sensitivity-Guided Pruning:** Achieves ~1.0 percentage point lower WER than magnitude-based or random pruning (statistically significant), with zero degenerate repetitions.
-- **Privacy-First On-Device App (`ViSlim Live`):** Audio never leaves the device (`encoder.onnx` 73.9 MB + `decoder.onnx` 63.6 MB).
+- **Privacy-First On-Device App (`ViSlim Live`):** Audio never leaves the device (`encoder.onnx` 73.9 MB + `decoder.onnx` 63.6 MB) — runs 100% offline in airplane mode to **prevent unauthorized voice data collection/leaks**, enhance **data safety**, and enable **personalized local speech processing** without cloud servers.
+- **Real-World Applications & Embedded Path:** Real-time captions for **deaf/hard-of-hearing users**, **split-screen two-way conversation**, and **regional-to-standard Vietnamese translation** (`"Bữa ni mần chi?" → "Hôm nay làm gì?"`) in offline areas and **confidential settings (clinics/medical)**, targeting **embedded deployment** (smart hearing aids, low-resource devices, ethnic minority languages).
 
 ---
 
